@@ -1,0 +1,62 @@
+----- What is web technology? -----
+web technology refers to tools, programming languages, protocols and technologies used to build  and run 
+the website or the webapplication on the internet .It allows communication between web browser(client) and web server 
+so that users can access website
+
+Components of web technology =>
+1.Client side(Front - end) : This is the part users see and interact with browser
+technologies used => HTML, CSS, JS
+Examples => Buttons, Forms, Images, Animations
+
+2.Server side(Back - end) : Handles data processing, authentication and database communication
+technologies used => Node.js, Python(flask), Java, C#
+Examples => Login authentication, processing payments, storing user data
+
+3.Database : DB Store and manage website data
+Example => MySQL, MongoDB, PostgreSQL, SQL Server
+Examples => User Accounts, orders, messages, product details
+
+4.Web protocols : Protocols are rules that allow communication over the internet
+Important Protocols => 
+    1.HTTP : Transfer web pages
+    2.HTTPS : secure version of HTTP
+    3.FTP : File Transfer
+
+5.How web technology works =>
+    1.You type a url in browser
+    2.The browser send request to a web server using HTTP
+    3.The server processes the request
+    4.The server sends back HTML, CSS, JS
+    5.The browser displays the webpage
+
+6.Types of Web Applications =>
+    1.Static websites => simple pages (HTML + CSS)
+    2.Dynamic websites => content changes using databases
+    3.Web Applications => Complex applications like facebook, gmail
+
+----- Real-time examples of Web Technology -----
+1.Search Engines : google
+2.E-commerce websites : Amazon, Flipkart
+3.Social Media platforms : Instagram, facebook
+4.Online Banking System: HDFC Bank
+5.Online video streaming : Youtube, Netflix
+
+----- What is JavaScript? -----
+JS is a programming language used to make web pages interactive and Dynamic
+It runs inside the browser and allows developers to add features like animations, form, validation,
+pop - ups and real -time updates
+A JavaScript file is saved with the .js extension so that browsers and servers recognize it as a JavaScript program
+
+----- Why do we use Node.js? -----
+Node.js is used to run js on the server side and build the fast, scalable web applications
+Normally, JavaScript runs only in the browser, but Node.js allows developers to run JavaScript outside the browser, especially on servers.
+
+----- Diffrence between js and node js
+| Feature          | JavaScript                                                                     | Node.js                                                                          |
+| ---------------- | ------------------------------------------------------------------------------ | -------------------------------------------------------------------------------- |
+| Definition       | JavaScript is a **programming language** used to create interactive web pages. | Node.js is a **runtime environment** used to run JavaScript outside the browser. |
+| Where it Runs    | Runs in the **web browser**.                                                   | Runs on the **server** or local machine.                                         |
+| Purpose          | Used for **frontend development** (UI, animations, form validation).           | Used for **backend development** (server, APIs, database operations).            |
+| Environment      | Browser environment like **Google Chrome**, **Mozilla Firefox**.               | Server environment using **Node.js**.                                            |
+| Access to System | Cannot directly access system files.                                           | Can access **file system, databases, and server resources**.                     |
+

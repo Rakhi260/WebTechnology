@@ -1,0 +1,88 @@
+----- Difference between var, let, and const -----
+| Feature        | `var`                                    | `let`                               | `const`                     |
+| -------------- | ---------------------------------------- | ----------------------------------- | --------------------------- |
+| Scope          | Function scope                           | Block scope                         | Block scope                 |
+| Re-declaration | Allowed                                  | Not allowed                         | Not allowed                 |
+| Re-assignment  | Allowed                                  | Allowed                             | Not allowed                 |
+| Hoisting       | Hoisted and initialized with `undefined` | Hoisted but not initialized         | Hoisted but not initialized |
+| Use Case       | Older JavaScript variable declaration    | Used when variable value may change | Used for constant values    |
+
+1.const = keeps the variable value same throughout
+2.var = keeps the latest updated value
+3.let = acts according to scope 
+
+----- Types of data: -----
+1. Primitive Data Types =>
+Primitive data types store single simple values and are immutable (cannot be changed directly).
+Types of Primitive Data =>
+    1.Number – Numeric values
+    2.String – Text values
+    3.Boolean – true or false
+    4.Undefined – Variable declared but not assigned a value
+    5.Null – Represents empty or no value
+    6.BigInt – Very large integers
+    7.Symbol – Unique identifiers
+Characteristics => 
+    1.Stores actual value
+    2.Fixed size
+    3.Stored in stack memory
+
+2.Non-Primitive =>
+Non-primitive data types store collections of values or complex data.
+Types of Non-Primitive Data =>
+    1.Object
+    2.Array
+    3.Function
+Characteristics
+    1.Stores reference (address) of value
+    2.Can store multiple values
+    3.Stored in heap memory
+
+----- Variable declaration: -----
+In JavaScript, variables can store different types of data such as numbers, strings, and booleans.
+We can use the typeof operator to check the data type of a variable.
+let age = 21;              // Number
+let name = "Rakhi";        // String
+let isStudent = true;      // Boolean
+let city;                  // Undefined
+let data = null;           // Null
+
+console.log(typeof age);
+console.log(typeof name);
+console.log(typeof isStudent);
+console.log(typeof city);
+console.log(typeof data);
+
+output =>
+number
+string
+boolean
+undefined
+object
+
+----- Difference between null and undefined -----
+undefined means a variable has been declared but no value is assigned.
+
+null means a variable is intentionally assigned an empty value.
+| Feature     | `null`                                        | `undefined`                                                 |
+| ----------- | --------------------------------------------- | ----------------------------------------------------------- |
+| Meaning     | Represents an **intentional empty value**     | Represents a **variable declared but not assigned a value** |
+| Assigned By | **Assigned by the programmer**                | **Automatically assigned by JavaScript**                    |
+| Type        | `object` (known JavaScript behavior)          | `undefined`                                                 |
+| Purpose     | Used when a variable should have **no value** | Indicates a variable is **not initialized**                 |
+
+1.Example of undefined
+let x;
+console.log(x); // undefined
+console.log(typeof x); // undefined
+
+Explanation:
+The variable is declared but no value is assigned.
+
+2.Example of null
+let y = null;
+console.log(y); // null
+console.log(typeof y); // object
+
+Explanation:
+The programmer intentionally sets the variable to have no value.

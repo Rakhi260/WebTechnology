@@ -1,0 +1,35 @@
+LAB01: js
+//acmascript
+//data types
+//loops
+//if else
+//var const let
+//diff between undefined and null
+
+#javascript interview question:
+1.what are the datatypes in javascript
+primitive -> 7 non-primitive -> object
+2.what is the type of null, why type of null is object
+3.diff between let const var, ==,===
+4.diff between undefined and null
+5.palindrome do js qs
+
+doubts:
+how to run html code in vs
+revise js
+
+1.
+difference between let,const,var
+const = keeps the variable value same throughout
+var = keeps the latest updated value
+let = acts according to scope
+
+2.
+Variable declarations
+type of null is object
+type of undefined is undefined
+
+3.console.log("start")
+set
+
+

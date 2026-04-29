@@ -1,0 +1,66 @@
+What is Express js?
+==> Express is a minimal and flexible web application framework 
+for node js that simplifies the development of web servers and api
+
+FEATURES OF EXPRESS:
+1.Routing
+2.Middleware support
+3.Request and response handling
+4.Rest api creation
+5.Template rendering
+
+npm = node package manager = install all the dependencies required
+pacakage.json = configuration file
+
+commands
+0.check if node = node -v
+1.npm init = file of package.json is created
+2.npm install express  = creates node_modules folder and package-lock.json file
+3.create entry file
+
+Routing in express js
+==> routiing refers to determining how an application respond to the client request for a specific url and http methods
+
+components of routing
+url paths http methods handle function
+
+middleware functions express js
+==> middleware functons that executes during the lifecycle of request before sending the final response
+they have access to three parameters request , response and next
+
+middleware flow
+    ||
+client request
+    ||
+middleware
+    ||
+route handler
+    ||
+response
+
+//middleware function
+function checkroute(req,res,next) =>{
+    console.log(request.url)
+}
+
+app.use((req,res,next) =>{
+   console.log("middleware executed",newDate())
+})
+
+//calling function
+app.use()
+
+
+activity
+1.Difference between package,json and package-lock.json
+2.Difference dev dependencies and dependencies
+3.http requests
+4.make department file and if /mechanical shld display mechanical students
+--------------------------------------------------------------------------------
+5.what is middleware function why we use it
+6.where do we use middleware function in company
+7.what is the types of middleware
+8.write 2 or 3 examples of middleware function
+9.write 2 or 4 examples of query parameters
+10.understand what is query parameters and why do we use query parameters in real world examples
+11.

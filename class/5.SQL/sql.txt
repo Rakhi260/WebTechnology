@@ -1,0 +1,56 @@
+SQL: Structured Query Language
+SQL is a structured
+
+activities:
+1.write a query for create table : create table table_name
+CREATE TABLE student (
+    id INT PRIMARY KEY,
+    name VARCHAR(50),
+    age INT
+);
+
+2.write a query for insert table :
+INSERT INTO student (id, name, age) 
+VALUES (1, 'Alice', 25);
+
+3.write a query for select table : SELECT * FROM student;
+
+4.write a query for update table : 
+DELETE FROM student 
+WHERE id = 1;
+
+5.write a query for delete table :
+DELETE FROM student 
+WHERE id = 1;
+
+connecting nodejs to sql:
+we used node.js backend to connect db
+
+
+CREATE DATABASE student
+
+write syntax for GET,POST,UPDATE,DELETE
+
+GET:
+app.get('/student',(req,res) =>{
+   select * from student;
+})
+
+POST:
+app.post('/student',(req,res) =>{
+   insert into student (id,name) values (1,"Rakhi");
+})
+
+PUT:
+app.put('/student',(req,res) =>{
+   update student set ;
+})
+
+DELETE
+app.delete('/student',(req,res) =>{
+    DELETE FROM student WHERE id = 1;
+})
+
+activities
+1.revise sql questions
+2.
